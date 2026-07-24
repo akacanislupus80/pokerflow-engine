@@ -1,0 +1,18 @@
+[package]
+name = "engine-proto"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+description = "Wire types and solve driver for the PokerFlow solver engine"
+
+[dependencies]
+# bincode is deliberately not enabled: it is only used by the engine's save/load path, and
+# upstream pins a release candidate whose traits changed in the 2.0 release. Solve artifacts
+# use our own portable format instead, so the dependency buys nothing.
+postflop-solver = { path = "../postflop-solver", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[features]
+default = []
+rayon = ["postflop-solver/rayon"]

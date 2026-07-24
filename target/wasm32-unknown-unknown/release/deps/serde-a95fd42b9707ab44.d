@@ -1,0 +1,14 @@
+/Users/DevMode/PokerFlow/engine/target/wasm32-unknown-unknown/release/deps/serde-a95fd42b9707ab44.d: /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /Users/DevMode/PokerFlow/engine/target/wasm32-unknown-unknown/release/build/serde-784a91a73c5cd60e/out/private.rs
+
+/Users/DevMode/PokerFlow/engine/target/wasm32-unknown-unknown/release/deps/libserde-a95fd42b9707ab44.rlib: /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /Users/DevMode/PokerFlow/engine/target/wasm32-unknown-unknown/release/build/serde-784a91a73c5cd60e/out/private.rs
+
+/Users/DevMode/PokerFlow/engine/target/wasm32-unknown-unknown/release/deps/libserde-a95fd42b9707ab44.rmeta: /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs /Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs /Users/DevMode/PokerFlow/engine/target/wasm32-unknown-unknown/release/build/serde-784a91a73c5cd60e/out/private.rs
+
+/Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/lib.rs:
+/Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/integer128.rs:
+/Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/mod.rs:
+/Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/de.rs:
+/Users/DevMode/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/serde-1.0.229/src/private/ser.rs:
+/Users/DevMode/PokerFlow/engine/target/wasm32-unknown-unknown/release/build/serde-784a91a73c5cd60e/out/private.rs:
+
+# env-dep:OUT_DIR=/Users/DevMode/PokerFlow/engine/target/wasm32-unknown-unknown/release/build/serde-784a91a73c5cd60e/out

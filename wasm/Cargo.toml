@@ -1,0 +1,19 @@
+[package]
+name = "pokerflow-engine-wasm"
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-or-later"
+description = "WebAssembly bindings for the PokerFlow solver engine"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+engine-proto = { path = "../crates/engine-proto" }
+wasm-bindgen = "0.2"
+serde_json = "1"
+
+[features]
+default = []
+# Multi-threaded solving. Requires a cross-origin isolated document for SharedArrayBuffer.
+threads = ["engine-proto/rayon"]
