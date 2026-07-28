@@ -16,3 +16,7 @@ serde_json = "1"
 [features]
 default = []
 rayon = ["postflop-solver/rayon"]
+
+[[bin]]
+name = "pf-solve"
+required-features = ["rayon"]

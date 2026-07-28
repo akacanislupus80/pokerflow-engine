@@ -1,0 +1,5 @@
+# Rust build output
+/target/
+
+# wasm-bindgen output, published as the @pokerflow/engine-wasm npm package
+/pkg/
