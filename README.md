@@ -1,6 +1,6 @@
 # pokerflow-engine
 
-The solver engine behind [PokerFlow](https://github.com/akacanislupus80/pokerflow-engine), published under **AGPL-3.0-or-later**.
+The solver engine behind PokerFlow, published under **AGPL-3.0-or-later**.
 
 This is a fork of [b-inary/postflop-solver](https://github.com/b-inary/postflop-solver) by Wataru
 Inariba, taken at the last upstream commit before development was suspended. See
